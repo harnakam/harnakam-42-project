@@ -1,0 +1,98 @@
+0 1 has taken a dongle
+0 1 has taken a dongle
+0 1 is compiling
+200 1 is debugging
+251 2 has taken a dongle
+251 2 has taken a dongle
+251 2 is compiling
+400 1 is refactoring
+451 2 is debugging
+502 3 has taken a dongle
+502 3 has taken a dongle
+502 3 is compiling
+651 2 is refactoring
+702 3 is debugging
+752 4 has taken a dongle
+752 4 has taken a dongle
+752 4 is compiling
+902 3 is refactoring
+952 4 is debugging
+1003 1 has taken a dongle
+1003 1 has taken a dongle
+1003 1 is compiling
+1152 4 is refactoring
+1204 1 is debugging
+1254 2 has taken a dongle
+1254 2 has taken a dongle
+1254 2 is compiling
+1404 1 is refactoring
+1454 2 is debugging
+1504 3 has taken a dongle
+1504 3 has taken a dongle
+1504 3 is compiling
+1654 2 is refactoring
+1705 3 is debugging
+1755 4 has taken a dongle
+1755 4 has taken a dongle
+1755 4 is compiling
+1905 3 is refactoring
+1956 4 is debugging
+2006 1 has taken a dongle
+2006 1 has taken a dongle
+2006 1 is compiling
+2156 4 is refactoring
+2206 1 is debugging
+2257 2 has taken a dongle
+2257 2 has taken a dongle
+2257 2 is compiling
+2406 1 is refactoring
+2458 2 is debugging
+2509 3 has taken a dongle
+2509 3 has taken a dongle
+2509 3 is compiling
+2659 2 is refactoring
+2710 3 is debugging
+2761 4 has taken a dongle
+2761 4 has taken a dongle
+2761 4 is compiling
+2910 3 is refactoring
+2961 4 is debugging
+3011 1 has taken a dongle
+3011 1 has taken a dongle
+3011 1 is compiling
+3161 4 is refactoring
+3211 1 is debugging
+3262 2 has taken a dongle
+3262 2 has taken a dongle
+3262 2 is compiling
+3411 1 is refactoring
+3462 2 is debugging
+3512 3 has taken a dongle
+3512 3 has taken a dongle
+3512 3 is compiling
+3663 2 is refactoring
+3713 3 is debugging
+3763 4 has taken a dongle
+3763 4 has taken a dongle
+3763 4 is compiling
+3914 3 is refactoring
+3963 4 is debugging
+4014 1 has taken a dongle
+4014 1 has taken a dongle
+4014 1 is compiling
+4163 4 is refactoring
+4215 1 is debugging
+4265 2 has taken a dongle
+4265 2 has taken a dongle
+4265 2 is compiling
+4415 1 is refactoring
+4465 2 is debugging
+4515 3 has taken a dongle
+4515 3 has taken a dongle
+4515 3 is compiling
+4665 2 is refactoring
+4715 3 is debugging
+4765 4 has taken a dongle
+4765 4 has taken a dongle
+4765 4 is compiling
+4916 3 is refactoring

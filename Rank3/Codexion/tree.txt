@@ -1,0 +1,52 @@
+.
+├── Makefile
+├── README.md
+├── codexion
+├── include
+│   └── codexion.h
+├── ja.subject.pdf
+├── output.txt
+├── src
+│   ├── compile
+│   │   ├── burnout
+│   │   │   ├── burnout.h
+│   │   │   └── monitor.c
+│   │   ├── coder
+│   │   │   ├── coder.c
+│   │   │   ├── coder.h
+│   │   │   └── cogergen.c
+│   │   ├── compile.h
+│   │   ├── dongle
+│   │   │   ├── dongle.h
+│   │   │   └── request.c
+│   │   └── scheduler
+│   │       ├── heap.c
+│   │       └── scheduler.h
+│   ├── debug
+│   │   ├── debug.h
+│   │   └── parse_debug.c
+│   ├── error
+│   │   ├── emsg.h
+│   │   ├── error.c
+│   │   ├── error.h
+│   │   └── etype.h
+│   ├── main.c
+│   ├── parse
+│   │   ├── convert.c
+│   │   ├── ingest.c
+│   │   ├── parse.c
+│   │   ├── parse.h
+│   │   └── validate.c
+│   ├── simulation
+│   │   ├── event.c
+│   │   ├── simulation.c
+│   │   ├── simulation.h
+│   │   ├── start.c
+│   │   └── wait.c
+│   └── utils
+│       ├── isnum.c
+│       ├── time.c
+│       └── utils.h
+└── tree.txt
+
+13 directories, 37 files
