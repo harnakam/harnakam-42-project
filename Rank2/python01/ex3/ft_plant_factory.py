@@ -5,6 +5,12 @@ class Plant:
         self.height = height
         self.age_days = age_days
 
+    def grow(self, amount: float = 0.8) -> None:
+        self.height = round(self.height + amount, 1)
+
+    def age(self, days: int = 1) -> None:
+        self.age_days += days
+
     def show(self) -> None:
         print(f"{self.name}: {self.height:.1f}cm, {self.age_days} days old")
 
@@ -20,7 +26,7 @@ def create_plants() -> list[Plant]:
 
 
 def main() -> None:
-    print("=== Plant Factory Output ===")
+    print("=== Plant Factory Output ===\n")
     for plant in create_plants():
         print("Created: ", end="")
         plant.show()

@@ -27,11 +27,13 @@ def main() -> None:
     start_height = rose.height
     print("=== Garden Plant Growth ===")
     rose.show()
+    print()
     for day in range(1, 8):
         print(f"=== Day {day} ===")
         rose.grow()
         rose.age()
         rose.show()
+        print()
     growth = round(rose.height - start_height, 1)
     print(f"Growth this week: {growth:.1f}cm")
 

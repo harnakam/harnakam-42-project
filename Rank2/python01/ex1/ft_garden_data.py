@@ -15,7 +15,7 @@ def main() -> None:
         Plant("Sunflower", 80, 45),
         Plant("Cactus", 15, 120),
     ]
-    print("=== Garden Plant Registry ===")
+    print("=== Garden Plant Registry ===\n")
     for plant in plants:
         plant.show()
 

@@ -33,16 +33,22 @@ class Plant:
 
 def main() -> None:
     plant = Plant("Rose", 15.0, 10)
-    print("=== Garden Security System ===")
-    print(f"Plant created: {plant.show()}")
+
+    print("=== Garden Security System ===\n")
+    print(f"1. Plant created: {plant.show()}")
+
     if plant.set_height(25):
-        print("Height updated: 25cm")
+        print(f"2. Height updated: {plant.get_height():g}cm")
+
     if plant.set_age(30):
-        print("Age updated: 30 days")
+        print(f"3. Age updated: {plant.get_age()} days")
+
     if not plant.set_height(-2):
-        print("Height update rejected")
+        print("4. Height update rejected")
+
     if not plant.set_age(-1):
-        print("Age update rejected")
+        print("5. Age update rejected")
+
     print(f"Current state: {plant.show()}")
 
 
