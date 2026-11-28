@@ -4,8 +4,8 @@ from pydantic import (
     BaseModel,
     ConfigDict,
     Field,
-    ValidationError,
 )
+
 try:
     import tomllib
 except ModuleNotFoundError:

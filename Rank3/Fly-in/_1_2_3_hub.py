@@ -4,8 +4,7 @@ class Hub:
         name, x, y = body.split()
 
         metadata = dict(
-            item.split("=", 1)
-            for item in meta.rstrip("]").split()
+            item.split("=", 1) for item in meta.rstrip("]").split()
         )
 
         self.name = name
@@ -13,6 +12,4 @@ class Hub:
         self.y = int(y)
         self.zone = metadata.get("zone", "normal")
         self.color = metadata.get("color", "none")
-        self.capacity: int | float = int(
-            metadata.get("max_drones", "1")
-        )
+        self.capacity: int | float = int(metadata.get("max_drones", "1"))

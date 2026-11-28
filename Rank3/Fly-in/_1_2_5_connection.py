@@ -4,10 +4,7 @@ class Connection:
         self.source, self.target = body.strip().split("-")
 
         metadata = dict(
-            item.split("=", 1)
-            for item in meta.rstrip("]").split()
+            item.split("=", 1) for item in meta.rstrip("]").split()
         )
 
-        self.capacity = int(
-            metadata.get("max_link_capacity", "1")
-        )
+        self.capacity = int(metadata.get("max_link_capacity", "1"))
