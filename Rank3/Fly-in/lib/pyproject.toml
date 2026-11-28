@@ -1,0 +1,18 @@
+[project]
+name = "lib"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "mlx",
+    "pydantic>=2.14.4",
+    "tomli>=2.5.0 ; python_full_version < '3.11'",
+]
+
+[dependency-groups]
+dev = [
+    "flake8>=7.4.1",
+    "mypy>=2.4.1",
+]
+
+[tool.uv.sources]
+mlx = { path = "mlx-2.5-py3-none-any.whl" }

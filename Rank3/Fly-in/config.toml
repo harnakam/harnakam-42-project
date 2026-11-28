@@ -1,0 +1,17 @@
+[parser]
+mode = "strict"
+
+[defaults]
+capacity = 1
+link_capacity = 1
+normal_cost = 1
+restricted_cost = 2
+priority_cost = 1
+color = "none"
+
+[simulation]
+map = "maps/easy.txt"
+algorithm = "dijkstra"
+
+[display]
+mode = "auto"
