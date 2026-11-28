@@ -4,9 +4,8 @@ UV          := uv
 PYTHON      := 3.10
 MAIN        := main.py
 ARGS        ?=
+DISPLAY_MODE ?= gui
 LIB         := lib
-
-MLX_REPO    := https://github.com/42school/mlx_CLXV.git
 
 export UV_CACHE_DIR := $(abspath $(LIB)/.cache)
 export UV_PYTHON_INSTALL_DIR := $(abspath $(LIB)/python)
@@ -22,21 +21,16 @@ install:
 	@$(UV) --version >/dev/null 2>&1 || \
 		curl -LsSf https://astral.sh/uv/install.sh | sh
 	@mkdir -p $(LIB)
+	@rm -f $(LIB)/uv.lock
 	@test -f $(LIB)/pyproject.toml || \
 		$(UV) init --bare --python $(PYTHON) $(LIB)
 	$(UV) add --project $(LIB) pydantic
+	$(UV) add --project $(LIB) nicegui
 	$(UV) add --project $(LIB) 'tomli; python_version < "3.11"'
 	$(UV) add --project $(LIB) --dev flake8 mypy
-	@set -e; \
-	tmp=$$(mktemp -d); \
-	trap 'rm -rf "$$tmp"' EXIT; \
-	git clone --depth 1 $(MLX_REPO) "$$tmp"; \
-	$(MAKE) -C "$$tmp"; \
-	cp "$$tmp"/mlx-*-py3-none-any.whl $(LIB)/; \
-	$(UV) add --project $(LIB) $(LIB)/mlx-*-py3-none-any.whl
 
 run:
-	$(UV) run --project $(LIB) python $(MAIN) $(ARGS)
+	$(UV) run --project $(LIB) python $(MAIN) --display $(DISPLAY_MODE) $(ARGS)
 
 debug:
 	$(UV) run --project $(LIB) python -m pdb $(MAIN) $(ARGS)
